@@ -5,7 +5,9 @@ If you are searching for meaningful yet affordable gift ideas, here is a curated
 ## Why Gifting Matters on Raksha Bandhan
 <img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/0f49766a-83f0-43ff-b767-3d7be4c6e870" />
 Exchanging gifts on Raksha Bandhan is a heartfelt tradition. A well-thought-out present shows that you remember your sibling and took time to choose something special just for them. Whether it’s your sister or cousin, a thoughtful gift strengthens the bond and makes the occasion more memorable.
+
 **Also Read:** [Rakhi Gifts for Sister](https://threadvibeliving.com/blogs/news/the-top-10-rakhi-gifts-for-sister?srsltid=AfmBOooiqYo-fATyii3VXDN8-cZwL3zGrlGhw5T8Z2VJ3xNj1BfE7FuN)
+
 ## Best Raksha Bandhan Gift Ideas for Sister Under ₹2000
 You don’t need an expensive budget to express love. With the right choice, even affordable gifts can leave a lasting impression.
 ### 1. Scented Candles
